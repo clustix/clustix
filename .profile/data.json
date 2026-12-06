@@ -1,6 +1,6 @@
 {
- "key": "10f393d0",
- "stars": 12,
+ "key": "d79aa0f0",
+ "stars": 13,
  "contributions": 185,
  "repos": 10,
  "followers": 8,
@@ -143,7 +143,7 @@
    "url": "https://github.com/clustix/BootStudio",
    "text": "Android root module for creating custom boot animations from videos.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "JavaScript",
    "topics": []
   },
