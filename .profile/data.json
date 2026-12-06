@@ -1,7 +1,7 @@
 {
- "key": "d79aa0f0",
+ "key": "1c33f2a9",
  "stars": 13,
- "contributions": 185,
+ "contributions": 187,
  "repos": 10,
  "followers": 8,
  "languages": [
@@ -14,12 +14,16 @@
    538856
   ],
   [
+   "Kotlin",
+   325827
+  ],
+  [
    "Rust",
-   41437
+   44405
   ],
   [
    "Python",
-   29368
+   38476
   ],
   [
    "TypeScript",
@@ -28,10 +32,6 @@
   [
    "Nix",
    5836
-  ],
-  [
-   "Java",
-   4066
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 2,
     "day": 6,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 6
  },
  "pins": [],
@@ -162,7 +162,7 @@
    "text": "A modern Android VPN client powered by sing-box, featuring Material 3, customizable themes, an interactive anime mascot, and multi-protocol support",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "Kotlin",
    "topics": []
   },
   {
