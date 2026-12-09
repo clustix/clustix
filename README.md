@@ -2,15 +2,11 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m clustix"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="25.838%" alt=""></picture><a href="https://t.me/victim_official"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://mailto:clustix.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="14.866%" alt="gmail"></picture></a><a href="https://steamcommunity.com/id/victim_zxc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="15.335%" alt="steam"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="25.838%" alt=""></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="25.838%" alt=""></picture><a href="https://t.me/victim_offical"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://mailto:clustix.dev@gmail.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="14.866%" alt="gmail"></picture></a><a href="https://steamcommunity.com/id/victim_zxc/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="15.335%" alt="steam"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="25.838%" alt=""></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
-
-<a href="https://github.com/clustix/Anixart-X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-anixart-x-dark.svg"><img src="assets/project-anixart-x-light.svg" width="49%" alt="Anixart-X"></picture></a>&nbsp;<a href="https://github.com/clustix/clustix"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-clustix-dark.svg"><img src="assets/project-clustix-light.svg" width="49%" alt="clustix"></picture></a>
-
-<a href="https://github.com/clustix/Melomash"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-melomash-dark.svg"><img src="assets/project-melomash-light.svg" width="49%" alt="Melomash"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

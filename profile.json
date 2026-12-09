@@ -21,17 +21,17 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "I build interfaces and small useful tools.",
-    "typing": true,
-    "avatarShape": "cookie12",
+    "subtitle": "Full-stack & systems dev. Building clean interfaces, fast tools, and things that actually work.",
+    "typing": false,
+    "avatarShape": "sunny",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Earth"
+        "label": "Kemerovo"
       },
       {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "Rust · C# · React"
       }
     ]
   },
@@ -40,15 +40,15 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer and designer"
+        "label": "Full-stack & desktop developer"
       },
       {
         "icon": "code",
-        "label": "Mostly frontend"
+        "label": "Frontend & UI/UX"
       },
       {
-        "icon": "palette",
-        "label": "Into Material Design"
+        "icon": "code_xml",
+        "label": "Open-source & side projects"
       }
     ]
   },
@@ -56,27 +56,60 @@
     "title": "Tech stack",
     "groups": [
       {
-        "title": "Main",
+        "title": "Languages",
         "items": [
           {
             "icon": "brand:sharp",
             "label": "C#"
           },
           {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
             "icon": "brand:python",
             "label": "Python"
           },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          }
+        ]
+      },
+      {
+        "title": "Frameworks",
+        "items": [
           {
             "icon": "brand:react",
             "label": "React"
           },
           {
-            "icon": "brand:javascript",
-            "label": "Java Script"
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
           },
           {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
+            "icon": "brand:vite",
+            "label": "Vite"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind CSS"
+          },
+          {
+            "icon": "brand:fastapi",
+            "label": "FastAPI"
+          },
+          {
+            "icon": "brand:tauri",
+            "label": "Tauri"
+          },
+          {
+            "icon": "brand:avaloniaui",
+            "label": "Avalonia"
           }
         ]
       },
@@ -84,37 +117,61 @@
         "title": "Tools",
         "items": [
           {
+            "icon": "brand:zedindustries",
+            "label": "Zed"
+          },
+          {
             "icon": "brand:firefoxbrowser",
             "label": "Firefox"
           },
           {
-            "icon": "brand:vim",
-            "label": "Vim"
+            "icon": "brand:rider",
+            "label": "JetBrains Rider"
           },
           {
-            "icon": "brand:zedindustries",
-            "label": "Zed"
+            "icon": "brand:webstorm",
+            "label": "WebStorm"
           },
           {
             "icon": "brand:git",
             "label": "Git"
           },
           {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
+            "icon": "brand:docker",
+            "label": "Docker"
+          }
+        ]
+      },
+      {
+        "title": "OS",
+        "items": [
+          {
+            "icon": "brand:archlinux",
+            "label": "Arch Linux"
+          },
+          {
+            "icon": "brand:apple",
+            "label": "macOS"
+          },
+          {
+            "icon": "brand:niri",
+            "label": "Niri"
+          },
+          {
+            "icon": "brand:hyprland",
+            "label": "Hyprland"
+          },
+          {
+            "icon": "brand:fishshell",
+            "label": "fish"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "manual",
-    "repos": [
-      "Anixart-X",
-      "clustix",
-      "nox-browser",
-      "Melomash"
-    ],
+    "source": "pinned",
+    "repos": [],
     "overrides": {},
     "empty": "No description yet.",
     "fork": "Fork"
@@ -128,7 +185,7 @@
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
-    "showLanguages": true
+    "showLanguages": false
   },
   "streak": {
     "title": "Streak",
@@ -140,11 +197,11 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/victim_official"
+        "url": "https://t.me/victim_offical"
       },
       {
         "icon": "brand:gmail",
-        "url": "https://mailto:clustix.dev@gmail.com"
+        "url": "https://mailto:clustix.dev@gmail.com/"
       },
       {
         "icon": "brand:steam",
@@ -152,7 +209,7 @@
       }
     ],
     "variant": "chip",
-    "fill": "tonal",
+    "fill": "outlined",
     "card": true
   },
   "buttons": {
@@ -161,7 +218,7 @@
         "icon": "language",
         "label": "My website",
         "url": "https://clustix.ru",
-        "style": "filled"
+        "style": "tonal"
       },
       {
         "icon": "book_2",
