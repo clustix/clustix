@@ -8,6 +8,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
+<a href="https://github.com/clustix/Anixart-X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-anixart-x-dark.svg"><img src="assets/project-anixart-x-light.svg" width="49%" alt="Anixart-X"></picture></a>&nbsp;<a href="https://github.com/clustix/BootStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-bootstudio-dark.svg"><img src="assets/project-bootstudio-light.svg" width="49%" alt="BootStudio"></picture></a>
+
+<a href="https://github.com/clustix/AuroraVPN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-auroravpn-dark.svg"><img src="assets/project-auroravpn-light.svg" width="49%" alt="AuroraVPN"></picture></a>&nbsp;<a href="https://github.com/clustix/scrust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-scrust-dark.svg"><img src="assets/project-scrust-light.svg" width="49%" alt="scrust"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
