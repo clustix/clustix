@@ -1,5 +1,5 @@
 {
- "key": "f2a33ffd",
+ "key": "5326617d",
  "stars": 21,
  "contributions": 197,
  "repos": 11,
@@ -166,7 +166,7 @@
   {
    "name": "scrust",
    "url": "https://github.com/clustix/scrust",
-   "text": "",
+   "text": "Desktop client for SoundCloud built using Rust",
    "fork": false,
    "stars": 1,
    "language": "Rust",
@@ -222,7 +222,7 @@
   {
    "name": "scrust",
    "url": "https://github.com/clustix/scrust",
-   "text": "",
+   "text": "Desktop client for SoundCloud built using Rust",
    "fork": false,
    "stars": 1,
    "language": "Rust",
