@@ -232,7 +232,7 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/victim_official"
+        "url": "https://t.me/victim_offical"
       },
       {
         "icon": "brand:gmail",
@@ -248,7 +248,7 @@
       }
     ],
     "variant": "chip",
-    "fill": "tonal",
+    "fill": "filled",
     "card": true
   },
   "buttons": {
@@ -263,7 +263,7 @@
         "icon": "book_2",
         "label": "All repositories",
         "url": "",
-        "style": "tonal"
+        "style": "filled"
       }
     ]
   }
