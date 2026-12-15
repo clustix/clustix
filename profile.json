@@ -21,17 +21,17 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "Full-stack & systems dev. Building clean interfaces, fast tools, and things that actually work.",
+    "subtitle": "Full stack & systems dev. Building clean interfaces,  fast tools, and things that actually work.",
     "typing": false,
     "avatarShape": "sunny",
     "chips": [
       {
         "icon": "location_on",
-        "label": "Kemerovo"
+        "label": "Stockholm"
       },
       {
         "icon": "code",
-        "label": "Rust · C# · React"
+        "label": "Rust · C# · JS"
       }
     ]
   },
@@ -44,10 +44,10 @@
       },
       {
         "icon": "code",
-        "label": "Frontend & UI/UX"
+        "label": "Fronted & UX/UI"
       },
       {
-        "icon": "code_xml",
+        "icon": "palette",
         "label": "Open-source & side projects"
       }
     ]
@@ -71,12 +71,12 @@
             "label": "Python"
           },
           {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
-          },
-          {
             "icon": "brand:javascript",
             "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
           }
         ]
       },
@@ -126,19 +126,23 @@
           },
           {
             "icon": "brand:rider",
-            "label": "JetBrains Rider"
+            "label": "Rider"
           },
           {
             "icon": "brand:webstorm",
             "label": "WebStorm"
           },
           {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
             "icon": "brand:git",
             "label": "Git"
           },
           {
-            "icon": "brand:docker",
-            "label": "Docker"
+            "icon": "brand:termius",
+            "label": "Codex"
           }
         ]
       },
@@ -163,16 +167,47 @@
           },
           {
             "icon": "brand:fishshell",
-            "label": "fish"
+            "label": "Fish"
+          },
+          {
+            "icon": "brand:zsh",
+            "label": "Zsh"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "pinned",
-    "repos": [],
-    "overrides": {},
+    "source": "manual",
+    "repos": [
+      "Anixart-X",
+      "AuroraVPN",
+      "BootStudio",
+      "scrust",
+      "WinYou"
+    ],
+    "overrides": {
+      "Anixart-X": {
+        "shape": "sunny",
+        "icon": "video_stable"
+      },
+      "AuroraVPN": {
+        "shape": "sunny",
+        "icon": "vpn_key"
+      },
+      "BootStudio": {
+        "shape": "sunny",
+        "icon": "restart_alt"
+      },
+      "scrust": {
+        "shape": "sunny",
+        "icon": "brand:soundcloud"
+      },
+      "WinYou": {
+        "shape": "sunny",
+        "icon": "desktop_windows"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -185,7 +220,7 @@
     "calendar": "Last 21 days",
     "weekdays": "SMTWTFS",
     "languages": "Languages across my repositories",
-    "showLanguages": false
+    "showLanguages": true
   },
   "streak": {
     "title": "Streak",
@@ -197,11 +232,15 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/victim_offical"
+        "url": "https://t.me/victim_official"
       },
       {
         "icon": "brand:gmail",
-        "url": "https://mailto:clustix.dev@gmail.com/"
+        "url": "mailto:clustix.dev@gmail.com"
+      },
+      {
+        "icon": "brand:x",
+        "url": "https://x.com/clustix"
       },
       {
         "icon": "brand:steam",
@@ -209,7 +248,7 @@
       }
     ],
     "variant": "chip",
-    "fill": "outlined",
+    "fill": "tonal",
     "card": true
   },
   "buttons": {
@@ -217,8 +256,8 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://clustix.ru",
-        "style": "tonal"
+        "url": "https://example.com",
+        "style": "filled"
       },
       {
         "icon": "book_2",
@@ -226,7 +265,6 @@
         "url": "",
         "style": "tonal"
       }
-    ],
-    "card": true
+    ]
   }
 }
