@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "clustix",
-  "seed": "#646B6E",
-  "seedFromAvatar": false,
-  "scheme": "monochrome",
+  "seed": "#383D59",
+  "seedFromAvatar": true,
+  "scheme": "fidelity",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -21,7 +21,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "Full stack & systems dev. Building clean interfaces,  fast tools, and things that actually work.",
+    "subtitle": "Full-stack & systems dev. Building clean interfaces, fast tools, and things that actually work.",
     "typing": false,
     "avatarShape": "sunny",
     "chips": [
@@ -44,11 +44,15 @@
       },
       {
         "icon": "code",
-        "label": "Fronted & UX/UI"
+        "label": "Frontend & UI/UX"
       },
       {
-        "icon": "palette",
+        "icon": "frame_source",
         "label": "Open-source & side projects"
+      },
+      {
+        "icon": "brand:linux",
+        "label": "Linux & tinkering"
       }
     ]
   },
@@ -59,12 +63,12 @@
         "title": "Languages",
         "items": [
           {
-            "icon": "brand:sharp",
-            "label": "C#"
-          },
-          {
             "icon": "brand:rust",
             "label": "Rust"
+          },
+          {
+            "icon": "brand:sharp",
+            "label": "C#"
           },
           {
             "icon": "brand:python",
@@ -188,24 +192,24 @@
     ],
     "overrides": {
       "Anixart-X": {
-        "shape": "sunny",
-        "icon": "video_stable"
+        "icon": "video_stable",
+        "shape": "sunny"
       },
       "AuroraVPN": {
-        "shape": "sunny",
-        "icon": "vpn_key"
+        "icon": "vpn_key",
+        "shape": "sunny"
       },
       "BootStudio": {
-        "shape": "sunny",
-        "icon": "restart_alt"
+        "icon": "restart_alt",
+        "shape": "sunny"
       },
       "scrust": {
-        "shape": "sunny",
-        "icon": "brand:soundcloud"
+        "icon": "brand:soundcloud",
+        "shape": "sunny"
       },
       "WinYou": {
-        "shape": "sunny",
-        "icon": "desktop_windows"
+        "icon": "desktop_windows",
+        "shape": "sunny"
       }
     },
     "empty": "No description yet.",
@@ -248,7 +252,7 @@
       }
     ],
     "variant": "chip",
-    "fill": "filled",
+    "fill": "tonal",
     "card": true
   },
   "buttons": {
@@ -263,7 +267,7 @@
         "icon": "book_2",
         "label": "All repositories",
         "url": "",
-        "style": "filled"
+        "style": "tonal"
       }
     ]
   }
