@@ -12,7 +12,7 @@
 
 <a href="https://github.com/clustix/BootStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-bootstudio-dark.svg"><img src="assets/project-bootstudio-light.svg" width="49%" alt="BootStudio"></picture></a>&nbsp;<a href="https://github.com/clustix/scrust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-scrust-dark.svg"><img src="assets/project-scrust-light.svg" width="49%" alt="scrust"></picture></a>
 
-<a href="https://github.com/clustix/WinYou"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-winyou-dark.svg"><img src="assets/project-winyou-light.svg" width="49%" alt="WinYou"></picture></a>
+<a href="https://github.com/clustix/WinYou"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-winyou-dark.svg"><img src="assets/project-winyou-light.svg" width="49%" alt="WinYou"></picture></a>&nbsp;<a href="https://github.com/clustix/GitHub-Canvas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-github-canvas-dark.svg"><img src="assets/project-github-canvas-light.svg" width="49%" alt="GitHub-Canvas"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

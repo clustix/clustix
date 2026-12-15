@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "clustix",
-  "seed": "#383D59",
+  "seed": "#475574",
   "seedFromAvatar": true,
   "scheme": "fidelity",
   "motion": true,
@@ -188,7 +188,8 @@
       "AuroraVPN",
       "BootStudio",
       "scrust",
-      "WinYou"
+      "WinYou",
+      "GitHub-Canvas"
     ],
     "overrides": {
       "Anixart-X": {
@@ -209,6 +210,10 @@
       },
       "WinYou": {
         "icon": "desktop_windows",
+        "shape": "sunny"
+      },
+      "GitHub-Canvas": {
+        "icon": "brand:github",
         "shape": "sunny"
       }
     },
