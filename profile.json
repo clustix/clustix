@@ -2,7 +2,7 @@
   "version": 1,
   "login": "clustix",
   "seed": "#475574",
-  "seedFromAvatar": true,
+  "seedFromAvatar": false,
   "scheme": "fidelity",
   "motion": true,
   "iconFill": true,
@@ -21,7 +21,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
-    "subtitle": "Full-stack & systems dev. Building clean interfaces, fast tools, and things that actually work.",
+    "subtitle": "Full-stack & systems dev. Building clean interfaces, fast tools, and things that actually work",
     "typing": false,
     "avatarShape": "sunny",
     "chips": [
@@ -47,7 +47,7 @@
         "label": "Frontend & UI/UX"
       },
       {
-        "icon": "frame_source",
+        "icon": "code_xml",
         "label": "Open-source & side projects"
       },
       {
@@ -193,8 +193,7 @@
     ],
     "overrides": {
       "Anixart-X": {
-        "icon": "video_stable",
-        "shape": "sunny"
+        "icon": "video_stable"
       },
       "AuroraVPN": {
         "icon": "vpn_key",
@@ -249,7 +248,7 @@
       },
       {
         "icon": "brand:x",
-        "url": "https://x.com/clustix"
+        "url": "https://x.com/clustix_dev"
       },
       {
         "icon": "brand:steam",
@@ -257,7 +256,7 @@
       }
     ],
     "variant": "chip",
-    "fill": "tonal",
+    "fill": "filled",
     "card": true
   },
   "buttons": {
@@ -265,7 +264,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "https://clustix.ru",
         "style": "filled"
       },
       {
