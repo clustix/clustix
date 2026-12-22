@@ -9,9 +9,14 @@ on:
       - profile.json
       - .profile/icons.json
       - .github/workflows/expressive-profile.yml
+      - .profile/inject_music.py
 
 permissions:
   contents: write
+
+concurrency:
+  group: expressive-profile-update
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -21,3 +26,14 @@ jobs:
       - uses: metawka/expressive-profile@v1
         with:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}
+      - name: Restore music card after profile generation
+        run: |
+          git pull --ff-only origin main
+          python3 .profile/inject_music.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Add music card to generated profile"
+            git push origin HEAD:main
+          fi
