@@ -1,37 +1,37 @@
 {
- "key": "8d516fd",
+ "key": "ef46b63a",
  "stars": 20,
  "contributions": 218,
- "repos": 11,
+ "repos": 12,
  "followers": 8,
  "languages": [
   [
-   "HTML",
-   8266277
-  ],
-  [
    "JavaScript",
-   575616
-  ],
-  [
-   "Kotlin",
-   337200
-  ],
-  [
-   "Rust",
-   113785
-  ],
-  [
-   "C#",
-   65957
-  ],
-  [
-   "Python",
-   41107
+   338150937
   ],
   [
    "C++",
-   37371
+   304995286
+  ],
+  [
+   "HTML",
+   259105829
+  ],
+  [
+   "C",
+   121932796
+  ],
+  [
+   "Kotlin",
+   36011042
+  ],
+  [
+   "Python",
+   31403759
+  ],
+  [
+   "Rust",
+   18596503
   ]
  ],
  "days": [
@@ -287,6 +287,15 @@
    "fork": false,
    "stars": 0,
    "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "nox-browser",
+   "url": "https://github.com/clustix/nox-browser",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
    "topics": []
   }
  ]
