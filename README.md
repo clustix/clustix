@@ -6,17 +6,13 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<!-- clustix-music-start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/clustix/VKMusic-readme/master/music-card-dark.svg"><img src="https://raw.githubusercontent.com/clustix/VKMusic-readme/master/music-card-light.svg" width="100%" alt="Now playing or last played track"></picture>
-<!-- clustix-music-end -->
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
 <a href="https://github.com/clustix/Anixart-X"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-anixart-x-dark.svg"><img src="assets/project-anixart-x-light.svg" width="49%" alt="Anixart-X"></picture></a>&nbsp;<a href="https://github.com/clustix/AuroraVPN"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-auroravpn-dark.svg"><img src="assets/project-auroravpn-light.svg" width="49%" alt="AuroraVPN"></picture></a>
 
 <a href="https://github.com/clustix/BootStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-bootstudio-dark.svg"><img src="assets/project-bootstudio-light.svg" width="49%" alt="BootStudio"></picture></a>&nbsp;<a href="https://github.com/clustix/scrust"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-scrust-dark.svg"><img src="assets/project-scrust-light.svg" width="49%" alt="scrust"></picture></a>
 
-<a href="https://github.com/clustix/WinYou"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-winyou-dark.svg"><img src="assets/project-winyou-light.svg" width="49%" alt="WinYou"></picture></a>&nbsp;<a href="https://github.com/clustix/GitHub-Canvas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-github-canvas-dark.svg"><img src="assets/project-github-canvas-light.svg" width="49%" alt="GitHub-Canvas"></picture></a>
+<a href="https://github.com/clustix/GitHub-Canvas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-github-canvas-dark.svg"><img src="assets/project-github-canvas-light.svg" width="49%" alt="GitHub-Canvas"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
