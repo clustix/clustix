@@ -1,9 +1,9 @@
 {
- "key": "d31575d5",
- "stars": 21,
+ "key": "883ab296",
+ "stars": 22,
  "contributions": 205,
  "repos": 11,
- "followers": 8,
+ "followers": 9,
  "languages": [
   [
    "JavaScript",
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -145,7 +149,7 @@
    "url": "https://github.com/clustix/Anixart-X",
    "text": "Unofficial Anixart client",
    "fork": false,
-   "stars": 13,
+   "stars": 14,
    "language": "HTML",
    "topics": []
   },
@@ -183,7 +187,7 @@
    "url": "https://github.com/clustix/Anixart-X",
    "text": "Unofficial Anixart client",
    "fork": false,
-   "stars": 13,
+   "stars": 14,
    "language": "HTML",
    "topics": []
   },
