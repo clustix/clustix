@@ -26,14 +26,101 @@ jobs:
       - uses: metawka/expressive-profile@v1
         with:
           token: ${{ secrets.PROFILE_TOKEN || github.token }}
-      - name: Restore music card after profile generation
+
+      - name: Sync generated profile
+        run: git pull --ff-only origin main
+
+      - name: Update GitHub avatar in hero cards
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git pull --ff-only origin main
+          python3 - <<'PY'
+          import base64
+          import os
+          import re
+          import subprocess
+          import urllib.parse
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          owner = os.environ["GITHUB_REPOSITORY_OWNER"]
+          url = subprocess.check_output(
+              ["gh", "api", f"users/{owner}", "--jq", ".avatar_url"],
+              text=True,
+          ).strip()
+
+          parts = urllib.parse.urlsplit(url)
+          if parts.scheme != "https" or parts.hostname != "avatars.githubusercontent.com":
+              raise ValueError("Unexpected GitHub avatar URL")
+          params = dict(urllib.parse.parse_qsl(parts.query))
+          params["s"] = "400"
+          url = urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(params)))
+          request = urllib.request.Request(url, headers={"User-Agent": "Clustix-Profile-Avatar"})
+          limit = 4 * 1024 * 1024
+          with urllib.request.urlopen(request, timeout=30) as response:
+              data = response.read(limit + 1)
+          if not data or len(data) > limit:
+              raise ValueError("Invalid avatar size")
+          if data.startswith(b"\xff\xd8\xff"):
+              mime = "image/jpeg"
+          elif data.startswith(b"\x89PNG\r\n\x1a\n"):
+              mime = "image/png"
+          elif data.startswith((b"GIF87a", b"GIF89a")):
+              mime = "image/gif"
+          elif data.startswith(b"RIFF") and data[8:12] == b"WEBP":
+              mime = "image/webp"
+          else:
+              raise ValueError("Unsupported avatar format")
+
+          uri = f"data:{mime};base64," + base64.b64encode(data).decode("ascii")
+          pending = []
+          for theme in ("dark", "light"):
+              path = Path(f"assets/hero-{theme}.svg")
+              original = path.read_text(encoding="utf-8")
+
+              # Replace only the image inside the existing avatar clipping path.
+              def replace_image(match):
+                  tag = match.group(0)
+                  if not re.search(r'\bclip-path=["\']url\(#ava\)["\']', tag):
+                      return tag
+                  updated, count = re.subn(
+                      r'(\b(?:xlink:)?href=)(["\'])(.*?)\2',
+                      lambda m: m.group(1) + m.group(2) + uri + m.group(2),
+                      tag,
+                      count=1,
+                  )
+                  if count != 1:
+                      raise ValueError("Avatar image has no href")
+                  return updated
+
+              tags = re.findall(r'<image\b[^>]*>', original)
+              avatar_tags = [tag for tag in tags if re.search(
+                  r'\bclip-path=["\']url\(#ava\)["\']', tag
+              )]
+              if len(avatar_tags) != 1:
+                  raise ValueError(f"Expected exactly one avatar image in {path}")
+              updated = re.sub(r'<image\b[^>]*>', replace_image, original)
+              ET.fromstring(updated)
+              if updated != original:
+                  pending.append((path, updated))
+
+          # Validate both themes before writing either file.
+          for path, updated in pending:
+              path.write_text(updated, encoding="utf-8")
+              print(f"Updated avatar: {path}")
+          if not pending:
+              print("Avatar is already up to date")
+          PY
+
+      - name: Restore music card and commit changes
+        run: |
           python3 .profile/inject_music.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/hero-dark.svg assets/hero-light.svg
           if ! git diff --cached --quiet; then
-            git commit -m "Add music card to generated profile"
+            git commit -m "Update profile avatar and music card"
             git push origin HEAD:main
           fi
